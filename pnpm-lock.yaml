@@ -207,8 +207,8 @@ importers:
         specifier: ^1.0.0
         version: 1.5.2
       '@microsoft/mxc-sdk':
-        specifier: 1.0.1
-        version: 1.0.1
+        specifier: 1.1.0
+        version: 1.1.0
       dompurify:
         specifier: ^3.4.2
         version: 3.4.18
@@ -710,9 +710,14 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@microsoft/mxc-sdk@1.0.1':
-    resolution: {integrity: sha512-2cP925G5+lQyKzjBVha8uNtVd7XESgDBtgi1yCYYSo9M3xiFyZWtCO4SWPGTk509rdI6nqjyGcZxvEP3t6l8Hg==}
+  '@microsoft/mxc-sdk@1.1.0':
+    resolution: {integrity: sha512-tSOPZ14ddCiXHc4hVNQp5Yi22HSQEfXh58Z4O/tLzERi+23rfRmMrJoxVK5jZYhlll68u4eF/UlQSaXWyUMj4w==}
     engines: {node: '>=24.0.0'}
+    peerDependencies:
+      '@microsoft/mxc-sdk-nvx-runtime-win32-x64': 1.1.0
+    peerDependenciesMeta:
+      '@microsoft/mxc-sdk-nvx-runtime-win32-x64':
+        optional: true
 
   '@modelcontextprotocol/client@2.3.1':
     resolution: {integrity: sha512-mIGZXpHsjnZ6lD+gD/WCMpR5k8yVQQ8nNFH1N0Srf7AvnwTUMYD6pvTY8ng2+He5FfV7YMZLmrjL7cLa/cc3dQ==}
@@ -3366,7 +3371,7 @@ snapshots:
   '@koromix/koffi-win32-x64@3.3.2':
     optional: true
 
-  '@microsoft/mxc-sdk@1.0.1':
+  '@microsoft/mxc-sdk@1.1.0':
     dependencies:
       koffi: 3.3.2
       node-pty: 1.1.0
