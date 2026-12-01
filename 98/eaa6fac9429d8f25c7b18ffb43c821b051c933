@@ -1,0 +1,23 @@
+package.json
+  s_a0e0e31b05e2c0::t_c23d0e6a5c2c48 26,57
+pnpm-lock.yaml
+  s_a0e0e31b05e2c0::t_4ecac496343a71 10-11,15-16,20-21,25-26,30-31,35-36,40-41,46-47,52-53,58-59,64-65,70-71,76-77,82-83,87-88,92-93,97-98,104,107,110,113,116,119,122,125,128,131,134,137,140,143,146,149,151-165,191,222-223,2346-2347,2462-2463,3202,4641,4772
+pnpm-workspace.yaml
+  s_a0e0e31b05e2c0::t_8c1ddabc658cf9 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "98eaa6fac9429d8f25c7b18ffb43c821b051c933",
+  "prompts": {},
+  "sessions": {
+    "s_a0e0e31b05e2c0": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dcc209b9effeRLqSptYr3JRSxi",
+        "model": "unknown"
+      },
+      "human_author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    }
+  }
+}
