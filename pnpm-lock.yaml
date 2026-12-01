@@ -219,8 +219,8 @@ importers:
         specifier: ^5.0.5
         version: 5.0.5
       pi-lsp:
-        specifier: 0.1.7
-        version: 0.1.7(@earendil-works/pi-coding-agent@1.5.2(@aws-sdk/credential-provider-node@3.972.84)(@smithy/signature-v4@5.7.4)(supports-color@7.2.0)(ws@8.22.0)(zod@4.6.7))(@earendil-works/pi-tui@1.5.2)(typebox@1.4.7)
+        specifier: 0.1.8
+        version: 0.1.8(@earendil-works/pi-coding-agent@1.5.2(@aws-sdk/credential-provider-node@3.972.84)(@smithy/signature-v4@5.7.4)(supports-color@7.2.0)(ws@8.22.0)(zod@4.6.7))(@earendil-works/pi-tui@1.5.2)(typebox@1.4.7)
       pi-mcp-adapter:
         specifier: 7.0.1
         version: 7.0.1(@earendil-works/pi-ai@1.5.2(@aws-sdk/credential-provider-node@3.972.84)(@smithy/signature-v4@5.7.4)(supports-color@7.2.0)(undici@6.29.1)(ws@8.22.0)(zod@4.6.7))(@earendil-works/pi-tui@1.5.2)(typebox@1.4.7)(zod@4.6.7)
@@ -2441,8 +2441,8 @@ packages:
   pathe@2.0.3:
     resolution: {integrity: sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==}
 
-  pi-lsp@0.1.7:
-    resolution: {integrity: sha512-bEmxw2pZ3lUh5LDJFCShnmjbCltmSZLOp6neIl+sWEfOEwMBi6IdOoQ2W00Fdc+k8i2Sw17p7XGElykWmDQOkg==}
+  pi-lsp@0.1.8:
+    resolution: {integrity: sha512-GUHUY77sqnRjGyl7jdOGQPw8k0FprJnxqheQn+oIryLf+uS9FSK/OGg1W3CWk1Q7YpX6BP1BDXjd9fqrFKbc2g==}
     engines: {node: '>=20'}
     peerDependencies:
       '@earendil-works/pi-coding-agent': '*'
@@ -4750,7 +4750,7 @@ snapshots:
 
   pathe@2.0.3: {}
 
-  pi-lsp@0.1.7(@earendil-works/pi-coding-agent@1.5.2(@aws-sdk/credential-provider-node@3.972.84)(@smithy/signature-v4@5.7.4)(supports-color@7.2.0)(ws@8.22.0)(zod@4.6.7))(@earendil-works/pi-tui@1.5.2)(typebox@1.4.7):
+  pi-lsp@0.1.8(@earendil-works/pi-coding-agent@1.5.2(@aws-sdk/credential-provider-node@3.972.84)(@smithy/signature-v4@5.7.4)(supports-color@7.2.0)(ws@8.22.0)(zod@4.6.7))(@earendil-works/pi-tui@1.5.2)(typebox@1.4.7):
     dependencies:
       '@earendil-works/pi-coding-agent': 1.5.2(@aws-sdk/credential-provider-node@3.972.84)(@smithy/signature-v4@5.7.4)(supports-color@7.2.0)(ws@8.22.0)(zod@4.6.7)
       '@earendil-works/pi-tui': 1.5.2
