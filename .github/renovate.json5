@@ -49,6 +49,32 @@
       "description": "Keep GitHub Actions pinned to commit SHAs.",
       "pinDigests": true
     },
+    // Keep vite core, wrapper, and vp in lockstep; core must match the wrapper's exact pin.
+    {
+      "description": "vite-plus monorepo lockstep: vite core alias in the default pnpm catalog.",
+      "matchManagers": ["npm"],
+      "matchFileNames": ["pnpm-workspace.yaml"],
+      "matchDepTypes": ["pnpm.catalog.default"],
+      "matchDepNames": ["vite"],
+      "matchPackageNames": ["@voidzero-dev/vite-plus-core"],
+      "groupName": "vite-plus monorepo"
+    },
+    {
+      "description": "vite-plus monorepo lockstep: vite-plus wrapper in the default pnpm catalog.",
+      "matchManagers": ["npm"],
+      "matchFileNames": ["pnpm-workspace.yaml"],
+      "matchDepTypes": ["pnpm.catalog.default"],
+      "matchDepNames": ["vite-plus"],
+      "matchPackageNames": ["vite-plus"],
+      "groupName": "vite-plus monorepo"
+    },
+    {
+      "description": "vite-plus monorepo lockstep: vp entry in mise.toml.",
+      "matchManagers": ["mise"],
+      "matchFileNames": ["mise.toml"],
+      "matchDepNames": ["vp"],
+      "groupName": "vite-plus monorepo"
+    },
     // The undici@^6 pin in pnpm-workspace.yaml must stay on the major its consumers declare;
     // without this cap Renovate offers cross-major versions for that override. Remove this rule
     // together with the undici@^6 pin when the pi packages and openai move to undici 8.
