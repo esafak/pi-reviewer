@@ -1,0 +1,29 @@
+pnpm-lock.yaml
+  s_bb6d2b1e7e57a2::t_fb4b8ea48f96b5 186,3212
+pnpm-workspace.yaml
+  s_a4da8f2bdd9b46::t_bc0a0967da3877 17-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1ffd6472505da4f7cebd41d5165f0a4b7aa737ed",
+  "prompts": {},
+  "sessions": {
+    "s_a4da8f2bdd9b46": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dc30b5733ffePXf3jzRYqS6HyO",
+        "model": "hy4-flash"
+      },
+      "human_author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    },
+    "s_bb6d2b1e7e57a2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dc231032affeBL5zQHC4NLnza9",
+        "model": "muse-spark-1.3-contributor"
+      },
+      "human_author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    }
+  }
+}
