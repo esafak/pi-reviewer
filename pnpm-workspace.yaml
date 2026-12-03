@@ -14,6 +14,9 @@ overrides:
   # they are still needed after upstream dependencies update.
   # Temporary transitive pins: remove each once normal resolution selects a patched version
   # without it; verify with `pnpm audit` after removing the pin.
+  # pi-coding-agent pins exact 5.0.12; 5.0.13 adds the upstream expansion
+  # work-budget fix (https://github.com/juliangruber/brace-expansion/commit/94f082b8c5f535915e2be440f9d2200dac773acc).
+  brace-expansion@^5.0.0: 5.0.13
   # CVE-2026-118764
   minimatch: 11.0.9
   # https://github.com/esafak/pi-reviewer/security/dependabot/37
