@@ -1,0 +1,21 @@
+pnpm-lock.yaml
+  s_7b9aec75c3facd::t_2c847e81181de4 187-188,1984-1985,2360-2361,3214,3221,3242,3425,4296,4675,4825
+pnpm-workspace.yaml
+  s_7b9aec75c3facd::t_372285d29248b8 20-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "238242a8f10a4446c6385663f489db7165d15357",
+  "prompts": {},
+  "sessions": {
+    "s_7b9aec75c3facd": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_db37ecd43ffe376587414nCspy",
+        "model": "hy4-flash"
+      },
+      "human_author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    }
+  }
+}
