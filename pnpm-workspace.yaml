@@ -16,7 +16,7 @@ overrides:
   # without it; verify with `pnpm audit` after removing the pin.
   # pi-coding-agent pins exact 5.0.12; 5.0.13 adds the upstream expansion
   # work-budget fix (https://github.com/juliangruber/brace-expansion/commit/94f082b8c5f535915e2be440f9d2200dac773acc).
-  brace-expansion@^5.0.0: 5.0.13
+  brace-expansion@^5.0.0: 5.1.0
   # Upstream packages pin minimatch 11.0.3 and cross-spawn 7.0.6, both below
   # patched releases; these overrides select the patched versions instead.
   minimatch: 11.0.10
