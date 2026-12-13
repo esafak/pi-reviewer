@@ -20,7 +20,7 @@ overrides:
   # Upstream packages pin minimatch 11.0.3 and cross-spawn 7.0.6, both below
   # patched releases; these overrides select the patched versions instead.
   minimatch: 11.0.10
-  cross-spawn@^7: 7.1.2
+  cross-spawn@^7: 8.0.0
 peerDependencyRules:
   allowAny:
     - vite
