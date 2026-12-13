@@ -20,6 +20,11 @@ overrides:
   # Upstream packages pin minimatch 11.0.3 and cross-spawn 7.0.6, both below
   # patched releases; these overrides select the patched versions instead.
   minimatch: 11.0.10
+  # Keep this override on v7 while transitive consumers default-import cross-spawn;
+  # v8 has no default export.
+  # TODO(v8): lift once these use named imports:
+  # @earendil-works/pi-coding-agent, @earendil-works/pi-mcp,
+  # pi-mcp-adapter, @modelcontextprotocol/client.
   cross-spawn@^7: 7.1.2
 peerDependencyRules:
   allowAny:
