@@ -195,7 +195,7 @@ overrides:
   vitest@*: 5.1.2
   brace-expansion@^5.0.0: 5.1.0
   minimatch: 11.0.10
-  cross-spawn@^7: 7.1.1
+  cross-spawn@^7: 7.1.2
 
 importers:
 
@@ -1991,8 +1991,8 @@ packages:
   convert-source-map@2.0.0:
     resolution: {integrity: sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==}
 
-  cross-spawn@7.1.1:
-    resolution: {integrity: sha512-5C1f5EJPk6MZcJQRmWrfv8T5Vo+9H/OIZTOJdrTAZlmQDeMdmZxMQD6IHJMkvmF253SajbDvJ8UHJy3xjj9tyA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   csstype@3.2.3:
@@ -3218,7 +3218,7 @@ snapshots:
       '@silvia-odwyer/photon-node': 0.3.4
       brace-expansion: 5.1.0
       chalk: 6.0.0
-      cross-spawn: 7.1.1
+      cross-spawn: 7.1.2
       diff: 8.0.4
       highlight.js: 10.7.3
       hosted-git-info: 9.0.3
@@ -3246,7 +3246,7 @@ snapshots:
 
   '@earendil-works/pi-mcp@1.7.0':
     dependencies:
-      cross-spawn: 7.1.1
+      cross-spawn: 7.1.2
 
   '@earendil-works/pi-schema@1.7.0': {}
 
@@ -3429,7 +3429,7 @@ snapshots:
   '@modelcontextprotocol/client@2.3.1':
     dependencies:
       '@modelcontextprotocol/core': 2.3.1
-      cross-spawn: 7.1.1
+      cross-spawn: 7.1.2
       eventsource: 3.0.7
       eventsource-parser: 3.1.1
       jose: 6.2.12
@@ -4300,7 +4300,7 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  cross-spawn@7.1.1:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -4825,7 +4825,7 @@ snapshots:
       '@napi-rs/keyring': 2.1.0
       ajv: 8.20.0
       ajv-formats: 3.0.1
-      cross-spawn: 7.1.1
+      cross-spawn: 7.1.2
       open: 10.2.0
       recheck: 4.6.0-beta.3
       smol-toml: 1.9.0
