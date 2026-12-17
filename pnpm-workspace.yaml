@@ -21,10 +21,20 @@ overrides:
   # patched releases; these overrides select the patched versions instead.
   minimatch: 11.0.10
   # Keep this override on v7 while transitive consumers default-import cross-spawn;
-  # v8 has no default export.
-  # TODO(v8): lift once these use named imports:
-  # @earendil-works/pi-coding-agent, @earendil-works/pi-mcp,
-  # pi-mcp-adapter, @modelcontextprotocol/client.
+  # v8 is ESM-only with named exports only and no default export.
+  # TODO(v8): lift only once every consumer below accepts v8 (named imports,
+  # or no longer depends on cross-spawn); keep the cross-spawn rule in
+  # .github/renovate.json5 in step with this list.
+  # - @earendil-works/pi-coding-agent (earendil-works/pi#13265: still
+  #   `import crossSpawn from "cross-spawn"`; upstream itself pins 7.1.2
+  #   per earendil-works/pi#12780, while the locked 1.7.0 pins 7.0.6)
+  # - @earendil-works/pi-mcp (earendil-works/pi#13265, packages/mcp stdio
+  #   transport; same default import)
+  # - pi-mcp-adapter (nicobailon/pi-mcp-adapter#1000: still requests ^7.0.6)
+  # - @modelcontextprotocol/client (modelcontextprotocol/typescript-sdk:
+  #   still requests ^7; unblocks via #2746 replacing cross-spawn with
+  #   tinyexec or a named-import migration — #3316/#3317 only raise the
+  #   v1 floor to patched 7.x)
   cross-spawn@^7: 7.1.2
   # pi-coding-agent pins exact semver 7.8.5; 7.8.6 patches the range-parsing
   # ReDoS (GHSA-rfgr-cjwv-66j6). Remove once upstream no longer pins a
