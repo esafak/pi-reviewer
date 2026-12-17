@@ -25,7 +25,7 @@ overrides:
   # TODO(v8): lift once these use named imports:
   # @earendil-works/pi-coding-agent, @earendil-works/pi-mcp,
   # pi-mcp-adapter, @modelcontextprotocol/client.
-  cross-spawn@^7: 7.1.2
+  cross-spawn@^7: 8.0.0
   # pi-coding-agent pins exact semver 7.8.5; 7.8.6 patches the range-parsing
   # ReDoS (GHSA-rfgr-cjwv-66j6). Remove once upstream no longer pins a
   # pre-patch version.
