@@ -45,6 +45,12 @@
       "groupName": "earendil-works pi packages"
     },
     {
+      "description": "TODO(v8): hold cross-spawn on v7 while transitive consumers default-import it (v8 is ESM-only with no default export); lift together with the pnpm-workspace.yaml override once pi-coding-agent/pi-mcp, pi-mcp-adapter, and @modelcontextprotocol/client accept v8 — see the TODO there for the upstream list",
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["cross-spawn"],
+      "allowedVersions": "7.x"
+    },
+    {
       "matchManagers": ["github-actions"],
       "description": "Keep GitHub Actions pinned to commit SHAs.",
       "pinDigests": true
