@@ -75,6 +75,7 @@ describe("pi-lsp stock lifecycle", () => {
         ]);
         const extension = await loadPiLspExtension();
         extension({
+          registerEntryRenderer: () => {},
           registerMessageRenderer: () => {},
           registerTool: (def: { name: string }) => {
             tools.set(def.name, def as never);
