@@ -188,6 +188,7 @@ describe("lsp agent tools", () => {
     >();
     const extension = await loadPiLspExtension();
     (extension as (pi: unknown) => void)({
+      registerEntryRenderer: () => {},
       registerMessageRenderer: () => {},
       registerTool: (def: unknown) => {
         const registration = def as { name?: unknown; execute?: unknown };
@@ -286,6 +287,7 @@ describe("lsp agent unavailable binaries", () => {
         const tools = new Map();
         const extension = await loadPiLspExtension();
         extension({
+          registerEntryRenderer: () => {},
           registerMessageRenderer: () => {},
           registerTool: (def) => {
             if (def && typeof def.name === "string") tools.set(def.name, def);
