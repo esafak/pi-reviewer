@@ -1,0 +1,21 @@
+tests/core/lsp-extension.test.ts
+  s_2c454271322248::t_3b85f26deedd33 191,290
+tests/core/lsp-lifecycle.test.ts
+  s_2c454271322248::t_34c483571b4cfa 78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "716bf104ada931c11a59753a1da4468cdfed99e0",
+  "prompts": {},
+  "sessions": {
+    "s_2c454271322248": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d78857f9bffdXMJDo9RLEPE9Fd",
+        "model": "muse-ember-1.1"
+      },
+      "human_author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    }
+  }
+}
