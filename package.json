@@ -26,7 +26,7 @@
     "pi-lsp": "0.1.9",
     "pi-mcp-adapter": "7.0.1",
     "tsx": "^4.20.5",
-    "typebox": "1.4.7"
+    "typebox": "1.4.8"
   },
   "devDependencies": {
     "@octokit/graphql-schema": "16.0.0",
