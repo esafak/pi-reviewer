@@ -265,7 +265,7 @@ importers:
         version: 31.0.1
       marked:
         specifier: ^18.0.0
-        version: 18.4.0
+        version: 18.4.1
       react:
         specifier: ^19.2.4
         version: 19.3.1
@@ -2146,8 +2146,8 @@ packages:
     engines: {node: '>= 20'}
     hasBin: true
 
-  marked@18.4.0:
-    resolution: {integrity: sha512-evbvoaiBPFO2lk2kSkIbrwjPMuX/HjKyefPdZbtwccsJWY91xlLF/SzB5hRsAOwStztmKC09i+IGsUcTYMt//A==}
+  marked@18.4.1:
+    resolution: {integrity: sha512-t0LCLuEv9HH38OZDnLhwUQZ/bwCeg0tK8eY3ssZHKEtiYW0nS5CKWqwETSt/pP6OC46Zwa26S1m5bwbjKTJgPA==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -4337,7 +4337,7 @@ snapshots:
 
   marked@18.0.11: {}
 
-  marked@18.4.0: {}
+  marked@18.4.1: {}
 
   minimatch@11.0.11:
     dependencies:
