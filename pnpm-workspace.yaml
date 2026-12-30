@@ -4,9 +4,9 @@ allowBuilds:
   protobufjs: true
 strictDepBuilds: false
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
   vitest: 5.1.2
-  vite-plus: 1.10.0
+  vite-plus: 1.12.0
 overrides:
   vite@*: "catalog:"
   vitest@*: "catalog:"
@@ -17,9 +17,14 @@ overrides:
   # pi-coding-agent pins exact 5.0.12; 5.0.13 adds the upstream expansion
   # work-budget fix (https://github.com/juliangruber/brace-expansion/commit/94f082b8c5f535915e2be440f9d2200dac773acc).
   brace-expansion@^5.0.0: 5.1.4
-  # Upstream packages pin minimatch 11.0.3 and cross-spawn 7.0.6, both below
-  # patched releases; these overrides select the patched versions instead.
-  minimatch: 11.0.13
+  # Upstream packages pin minimatch 11.0.3, below the patched release for
+  # CVE-2026-162207 (GHSA-p9q2-3w37-w9wr,
+  # https://github.com/esafak/pi-reviewer/security/dependabot/48); this
+  # override selects the patched version instead. Remove when upstream
+  # packages require >= 11.0.25 (verify with `pnpm audit`).
+  minimatch: 11.0.25
+  # Upstream packages pin cross-spawn 7.0.6, below the patched release;
+  # this override selects the patched version instead.
   # Keep this override on v7 while transitive consumers default-import cross-spawn;
   # v8 is ESM-only with named exports only and no default export.
   # TODO(v8): lift only once every consumer below accepts v8 (named imports,
