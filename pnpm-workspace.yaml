@@ -16,31 +16,15 @@ overrides:
   # without it; verify with `pnpm audit` after removing the pin.
   # pi-coding-agent pins exact 5.0.12; 5.0.13 adds the upstream expansion
   # work-budget fix (https://github.com/juliangruber/brace-expansion/commit/94f082b8c5f535915e2be440f9d2200dac773acc).
-  brace-expansion@^5.0.0: 5.1.5
+  # Scope to that exact pin so other consumers (e.g. minimatch requiring
+  # ^5.1.6) resolve their own patched releases.
+  brace-expansion@5.0.12: 5.1.5
   # Upstream packages pin minimatch 11.0.3, below the patched release for
   # CVE-2026-162207 (GHSA-p9q2-3w37-w9wr,
   # https://github.com/esafak/pi-reviewer/security/dependabot/48); this
   # override selects the patched version instead. Remove when upstream
   # packages require >= 11.0.25 (verify with `pnpm audit`).
   minimatch: 11.0.25
-  # Upstream packages pin cross-spawn 7.0.6, below the patched release;
-  # this override selects the patched version instead.
-  # Keep this override on v7 while transitive consumers default-import cross-spawn;
-  # v8 is ESM-only with named exports only and no default export.
-  # TODO(v8): lift only once every consumer below accepts v8 (named imports,
-  # or no longer depends on cross-spawn); keep the cross-spawn rule in
-  # .github/renovate.json5 in step with this list.
-  # - @earendil-works/pi-coding-agent (earendil-works/pi#13265: still
-  #   `import crossSpawn from "cross-spawn"`; upstream itself pins 7.1.2
-  #   per earendil-works/pi#12780, while the locked 1.7.0 pins 7.0.6)
-  # - @earendil-works/pi-mcp (earendil-works/pi#13265, packages/mcp stdio
-  #   transport; same default import)
-  # - pi-mcp-adapter (nicobailon/pi-mcp-adapter#1000: still requests ^7.0.6)
-  # - @modelcontextprotocol/client (modelcontextprotocol/typescript-sdk:
-  #   still requests ^7; unblocks via #2746 replacing cross-spawn with
-  #   tinyexec or a named-import migration — #3316/#3317 only raise the
-  #   v1 floor to patched 7.x)
-  cross-spawn@^7: 7.1.2
   # pi-coding-agent pins exact semver 7.8.5; 7.8.6 patches the range-parsing
   # ReDoS (GHSA-rfgr-cjwv-66j6). Remove once upstream no longer pins a
   # pre-patch version.

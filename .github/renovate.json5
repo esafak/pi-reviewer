@@ -44,8 +44,20 @@
       "matchPackageNames": ["/^@earendil-works\\/pi-/"],
       "groupName": "earendil-works pi packages"
     },
+    // TODO(v8): hold cross-spawn on v7 while transitive consumers
+    // default-import it (v8 is ESM-only with named exports only and no
+    // default export); lift once every consumer below accepts v8
+    // (named imports, or no longer depends on cross-spawn):
+    // - @earendil-works/pi-coding-agent and pi-mcp (pin exact 7.1.2;
+    //   earendil-works/pi#13265, the named-import migration, was closed
+    //   as not planned, and locked 1.10.0 releases still pin 7.1.2)
+    // - pi-mcp-adapter (nicobailon/pi-mcp-adapter#1000: still requests ^7.0.6)
+    // - @modelcontextprotocol/client (modelcontextprotocol/typescript-sdk:
+    //   still requests ^7; unblocks via #2746 replacing cross-spawn with
+    //   tinyexec or a named-import migration — #3316/#3317 only raise the
+    //   v1 floor to patched 7.x)
     {
-      "description": "TODO(v8): hold cross-spawn on v7 while transitive consumers default-import it (v8 is ESM-only with no default export); lift together with the pnpm-workspace.yaml override once pi-coding-agent/pi-mcp, pi-mcp-adapter, and @modelcontextprotocol/client accept v8 — see the TODO there for the upstream list",
+      "description": "TODO(v8): hold cross-spawn on v7 while transitive consumers default-import it (v8 is ESM-only with no default export); lift once every consumer in the comment above accepts v8",
       "matchManagers": ["npm"],
       "matchPackageNames": ["cross-spawn"],
       "allowedVersions": "7.x"
