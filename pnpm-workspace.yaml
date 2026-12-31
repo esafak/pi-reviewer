@@ -18,7 +18,7 @@ overrides:
   # work-budget fix (https://github.com/juliangruber/brace-expansion/commit/94f082b8c5f535915e2be440f9d2200dac773acc).
   # Scope to that exact pin so other consumers (e.g. minimatch requiring
   # ^5.1.6) resolve their own patched releases.
-  brace-expansion@5.0.12: 5.1.5
+  brace-expansion@5.0.12: 5.1.6
   # Upstream packages pin minimatch 11.0.3, below the patched release for
   # CVE-2026-162207 (GHSA-p9q2-3w37-w9wr,
   # https://github.com/esafak/pi-reviewer/security/dependabot/48); this
